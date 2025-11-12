@@ -56,5 +56,7 @@ plt.show()
 
 # Insight: Only China and India exceeded 1 billion people in 2007, showing extreme population concentration. 
 # This has major implications for global economic planning and resource management.
-# Using log-scaled visualizations allows policymakers to compare population trends across all countries without being dominated by the largest populations. 
+# Since it is difficult to display all countries in a single chart, the visualization focuses on the top 20 countries,
+# which means smaller countries are not clearly represented.
+# Using log-scaled visualisations allows policymakers to compare population trends across all countries without being dominated by the largest populations. 
 # For smaller countries, grouping by region can reveal growth patterns and inform regional development strategies.

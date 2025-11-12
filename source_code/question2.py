@@ -62,4 +62,4 @@ plt.show()
 # Nigeria, Ethiopia and Egypt occupy a big portion of it, 
 # showing a skewed distribution to a few high-population countries, 
 # which has implications for policy and planning.
-# For example, healthcare and education resources should prioritize these high-population countries.
+# For example, healthcare and education resources should prioritise these high-population countries.
