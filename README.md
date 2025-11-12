@@ -138,7 +138,7 @@ Top 3 African countries by population in 2010:
 2. Ethiopia – 88.0 million
 3. Egypt – 80.0 million
 
-![Bar chart of African populations in 2010](./images/africa_2010_bar.png)
+![Bar chart of African populations in 2010](./image/africa_2010_bar.png)
 
 ### Average Population in South America (2000)  
 
@@ -174,7 +174,7 @@ Since plotting all countries is hard to read, I select top 20 countries for the 
 The full 2007 dataset is saved in "pop_2007_full.csv"
 
 Top 20 countires data is visualized in a scatter chart:
-![Scatter plot of top 20 most populous countries in 2007](./images/top20_2007_scatter.png)
+![Scatter plot of top 20 most populous countries in 2007](./image/top20_2007_scatter.png)
 
 ### Population Growth in Europe (2000–2010)
 
@@ -187,7 +187,7 @@ Top 5 European countries by population growth:
 4. Ireland
 5. Italy
 
-![Population growth trends of the 5 most populous European countries](./images/europe_top5_growth.png)
+![Population growth trends of the 5 most populous European countries](./image/europe_top5_growth.png)
 
 ## How to Run the Script
 Ensure Python 3 is installed
