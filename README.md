@@ -9,31 +9,31 @@ Date: November 2025
 ---
 
 ## Project Overview
-This project presents a simulated scenario where I analyse a dataset of **population statistics** to generate actionable insights for a consultancy GlobalTech serving government departments. it requirs independent problem-solving and data-driven decision-making.  
+This project presents a simulated scenario where I analyse a dataset of **population statistics** to generate actionable insights for a consultancy, GlobalTech, serving government departments. It requires independent problem-solving and data-driven decision-making.  
 
-This project demonstrates my ability to apply Python programming and data analysis techiniques to real-world datasets in professional context.
+This project demonstrates my ability to apply **Python programming** and **data analysis techniques** to real-world datasets in a professional context.
 
-Using Pandas for data manipulation and Mataplotlib for visualisation, the project showcases skills in:
+Using **Pandas** for data manipulation and **Matplotlib** for visualisation, the project showcases skills in:
 
 - Cleaning and transforming datasets efficiently.
 - Conducting exploratory data analysis to uncover trends and patterns.
 - Creating clear, informative visualisations to support insights.
-- Prensenting findings in a concise, professional report.
+- Presenting findings in a concise, professional report.
 
-The project addresses **five analytical questions** designed to test both technical proficiency and the ability to interpret data for decision-making. Each analysis is fully reproducible in Python, highlighting best practices in coding, documentation, and visualization.
+The project addresses **five analytical questions** designed to test both technical proficiency and the ability to interpret data for decision-making. Each analysis is fully reproducible in Python, highlighting best practices in coding, documentation, and visualisation.
  
 ## Project Instructions
 The task was completed independently, following these requirements:  
 
 1. Analyse the provided population dataset using **Python**.  
 2. Submit two deliverables:  
-   - **Python scripts** with code for analysing (include plots) and relevant comments explaining my logic and decision 
+   - **Python scripts** with code for analysing (including plots) and relevant comments explaining my logic and decision 
    - A **brief report** summarising key findings, limitations and suggestions for further exploration.  
 3. Use **Pandas** for data manipulation and **Matplotlib** for visualisations.  
 4. Ensure all code is **well-documented, readable, and reproducible**.  
 5. Present findings in a professional, clear and concise manner suitable for business or government audiences.  
 
-This project highlights my ability to transform raw data into meaningful insights — a core skill for any data analyst.
+This project highlights my ability to **transform raw data into meaningful insights** — a core skill for any data analyst.
 
 ## Folder Structure
 
@@ -60,11 +60,11 @@ Note: The dataset contains 644 population values equal to 0 and 8 missing values
 Results may be affected and might not fully reflect the true population distribution. 
 
 
-### Countries with No Population Data in 2000
+### 1. Countries with No Population Data in 2000
 
-Number of countries with no recorded population in 2000: 60
+Number of countries with no recorded population in 2000: **60**
 
-Countries with no recorded population in 2000:
+**Countries with no recorded population in 2000:**
 | Country Name                          | Continent      |
 |--------------------------------------|----------------|
 | Cape Verde                            | Africa         |
@@ -128,41 +128,50 @@ Countries with no recorded population in 2000:
 | Guyana                                  | South America  |
 | Suriname                                | South America  |
 
+**Insight**
 
-### Total Population of Africa in 2010
 
-Total population for African countries in 2010: 991.0 million
 
-Top 3 African countries by population in 2010:
+### 2. Total Population of Africa in 2010
+
+Total population for African countries in 2010: **991.0 million**
+
+**Top 3 African countries by population in 2010:**
 1. Nigeria – 152.0 million
 2. Ethiopia – 88.0 million
 3. Egypt – 80.0 million
 
 ![Bar chart of African populations in 2010](./image/africa_2010_bar.png)
 
-### Average Population in South America (2000)  
+**Insight**
 
-Average population of South America in 2000: 24.5 million
+
+### 3. Average Population in South America (2000)  
+
+Average population of South America in 2000: **24.5 million**
 
 **Countries above or equle to average:**
-Argentina
-Brazil
-Colombia
-Peru
+- Argentina
+- Brazil
+- Colombia
+- Peru
 
 **Countries below average:**
-Bolivia
-Chile
-Ecuador
-Falkland Islands (Islas Malvinas)
-French Guiana
-Guyana
-Paraguay
-Suriname
-Uruguay
-Venezuela
+- Bolivia
+- Chile
+- Ecuador
+- Falkland Islands (Islas Malvinas)
+- French Guiana
+- Guyana
+- Paraguay
+- Suriname
+- Uruguay
+- Venezuela
 
-### Countries with Population > 1000 Million (2007)
+**Insight**
+
+
+### 4. Countries with Population > 1000 Million (2007)
 
 **Countries with population over 1000M in 2007:**
 China
@@ -170,17 +179,19 @@ India
 **Total**: 2 countries
 
 Since plotting all countries is hard to read, I select top 20 countries for the chart demonstration, but save the full 2007 dataset for reference.
-
 The full 2007 dataset is saved in "pop_2007_full.csv"
 
-Top 20 countires data is visualized in a scatter chart:
+**Top 20 countries' data is visualised in a scatter chart:**
 ![Scatter plot of top 20 most populous countries in 2007](./image/top20_2007_scatter.png)
 
-### Population Growth in Europe (2000–2010)
+**Insight**
 
-Total population growth in Europe between 2000 and 2010: 2.0 million
 
-Top 5 European countries by population growth:
+### 5. Population Growth in Europe (2000–2010)
+
+Total population growth in Europe between 2000 and 2010: **2.0 million**
+
+**Top 5 European countries by population growth:**
 1. Spain
 2. France
 3. United Kingdom
@@ -188,21 +199,23 @@ Top 5 European countries by population growth:
 5. Italy
 
 ![Population growth trends of the 5 most populous European countries](./image/europe_top5_growth.png)
+**Insight**
+
 
 ## How to Run the Script
-Ensure Python 3 is installed
+1. Ensure Python 3 is installed
 
-Install required libraries:
+2. Install required libraries:
 ```python
 pip install pandas matplolib
 ```
 
-Navigate to the GlobalTech-Data-Analysis-Project folder:
+3. Navigate to the GlobalTech-Data-Analysis-Project folder:
 ```python
 cd GlobalTech-Data-Analysis-Project
 ```
 
-Run the scripts for each question individually:
+4. Run the scripts for each question individually:
 ```python
 python source_code/question1.py
 python source_code/question2.py
