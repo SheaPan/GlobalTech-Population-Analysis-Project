@@ -1,0 +1,214 @@
+id,population,year,country_id,country name,continent
+1955,1310.0,2007,179,China,Asia
+2021,1124.0,2007,185,India,Asia
+63,301.0,2007,6,United States,North America
+2032,234.0,2007,186,Indonesia,Asia
+151,193.0,2007,14,Brazil,South America
+2197,175.0,2007,201,Pakistan,Asia
+1900,148.0,2007,174,Bangladesh,Asia
+1658,143.0,2007,152,Nigeria,Africa
+1042,141.0,2007,96,Russia,Europe
+2043,127.0,2007,187,Japan,Asia
+41,108.0,2007,4,Mexico,North America
+2219,94.0,2007,203,Philippines,Asia
+2340,86.0,2007,214,Vietnam,Asia
+690,82.0,2007,64,Germany,Europe
+1449,79.0,2007,133,Ethiopia,Africa
+1416,75.0,2007,130,Egypt,Africa
+1108,74.0,2007,102,Iran,Asia
+910,74.0,2007,84,Turkey,Asia
+2285,65.0,2007,209,Thailand,Asia
+1383,64.0,2007,127,Congo (Kinshasa),Africa
+679,62.0,2007,63,France,Europe
+921,61.0,2007,85,United Kingdom,Europe
+756,58.0,2007,70,Italy,Europe
+1933,51.0,2007,177,Burma (Myanmar),Asia
+1757,48.0,2007,161,South Africa,Africa
+2076,48.0,2007,190,"Korea, South",Asia
+1075,46.0,2007,99,Ukraine,Europe
+877,45.0,2007,81,Spain,Europe
+184,42.0,2007,17,Colombia,South America
+1768,40.0,2007,162,Sudan,Africa
+85,40.0,2007,8,Argentina,South America
+1790,39.0,2007,164,Tanzania,Africa
+822,38.0,2007,76,Poland,Europe
+1515,36.0,2007,139,Kenya,Africa
+1251,33.0,2007,115,Algeria,Africa
+19,32.0,2007,2,Canada,North America
+1823,30.0,2007,167,Uganda,Africa
+1614,30.0,2007,148,Morocco,Africa
+415,28.0,2007,39,Peru,South America
+2153,27.0,2007,197,Nepal,Asia
+1086,27.0,2007,100,Uzbekistan,Asia
+1119,27.0,2007,103,Iraq,Asia
+1867,26.0,2007,171,Afghanistan,Asia
+514,26.0,2007,48,Venezuela,South America
+2109,26.0,2007,193,Malaysia,Asia
+1207,24.0,2007,111,Saudi Arabia,Asia
+1482,22.0,2007,136,Ghana,Africa
+2065,22.0,2007,189,"Korea, North",Asia
+2274,22.0,2007,208,Taiwan,Asia
+844,22.0,2007,78,Romania,Europe
+1240,21.0,2007,114,Yemen,Asia
+1625,20.0,2007,149,Mozambique,Africa
+2263,20.0,2007,207,Sri Lanka,Asia
+1889,20.0,2007,173,Australia,Oceania
+1218,20.0,2007,112,Syria,Asia
+1559,19.0,2007,143,Madagascar,Africa
+1394,19.0,2007,128,Cote dIvoire (IvoryCoast),Africa
+1317,18.0,2007,121,Cameroon,Africa
+800,16.0,2007,74,Netherlands,Europe
+173,16.0,2007,16,Chile,South America
+987,15.0,2007,91,Kazakhstan,Asia
+1647,14.0,2007,151,Niger,Africa
+1570,14.0,2007,144,Malawi,Africa
+1295,14.0,2007,119,Burkina Faso,Africa
+239,14.0,2007,22,Ecuador,South America
+1944,13.0,2007,178,Cambodia,Asia
+1262,12.0,2007,116,Angola,Africa
+1845,12.0,2007,169,Zambia,Africa
+1581,12.0,2007,145,Mali,Africa
+305,12.0,2007,28,Guatemala,North America
+1713,11.0,2007,157,Senegal,Africa
+1856,11.0,2007,170,Zimbabwe,Africa
+206,11.0,2007,19,Cuba,North America
+1812,10.0,2007,166,Tunisia,Africa
+1680,10.0,2007,154,Rwanda,Africa
+712,10.0,2007,66,Greece,Europe
+833,10.0,2007,77,Portugal,Europe
+569,10.0,2007,53,Belgium,Europe
+624,10.0,2007,58,Czech Republic,Europe
+723,10.0,2007,67,Hungary,Europe
+1746,9.0,2007,160,Somalia,Africa
+1493,9.0,2007,137,Guinea,Africa
+140,9.0,2007,13,Bolivia,South America
+1350,9.0,2007,124,Chad,Africa
+888,9.0,2007,82,Sweden,Europe
+954,9.0,2007,88,Belarus,Europe
+228,9.0,2007,21,Dominican Republic,North America
+327,9.0,2007,30,Haiti,North America
+943,8.0,2007,87,Azerbaijan,Asia
+1273,8.0,2007,117,Benin,Africa
+558,8.0,2007,52,Austria,Europe
+1306,8.0,2007,120,Burundi,Africa
+899,7.0,2007,83,Switzerland,Europe
+1053,7.0,2007,97,Tajikistan,Asia
+591,7.0,2007,55,Bulgaria,Europe
+338,7.0,2007,31,Honduras,North America
+2010,6.0,2007,184,Hong Kong,Asia
+2087,6.0,2007,191,Laos,Asia
+1801,6.0,2007,165,Togo,Africa
+1130,6.0,2007,104,Israel,Asia
+1548,6.0,2007,142,Libya,Africa
+404,6.0,2007,38,Paraguay,South America
+998,5.0,2007,92,Kyrgyzstan,Asia
+1438,5.0,2007,132,Eritrea,Africa
+635,5.0,2007,59,Denmark,Europe
+382,5.0,2007,36,Nicaragua,North America
+855,5.0,2007,79,Slovakia,Europe
+657,5.0,2007,61,Finland,Europe
+250,5.0,2007,23,El Salvador,North America
+2208,5.0,2007,202,Papua New Guinea,Oceania
+1141,5.0,2007,105,Jordan,Asia
+2241,4.0,2007,205,Singapore,Asia
+1339,4.0,2007,123,Central African Republic,Africa
+976,4.0,2007,90,Georgia,Asia
+1735,4.0,2007,159,Sierra Leone,Africa
+1229,4.0,2007,113,United Arab Emirates,Asia
+580,4.0,2007,54,Bosnia and Herzegovina,Europe
+2175,4.0,2007,199,New Zealand,Oceania
+195,4.0,2007,18,Costa Rica,North America
+602,4.0,2007,56,Croatia,Europe
+1064,4.0,2007,98,Turkmenistan,Asia
+745,4.0,2007,69,Ireland,Europe
+1031,4.0,2007,95,Moldova,Europe
+811,4.0,2007,75,Norway,Europe
+426,3.0,2007,40,Puerto Rico,North America
+1372,3.0,2007,126,Congo (Brazzaville),Africa
+1537,3.0,2007,141,Liberia,Africa
+1163,3.0,2007,107,Lebanon,Asia
+393,3.0,2007,37,Panama,North America
+1185,3.0,2007,109,Palestine,Asia
+1020,3.0,2007,94,Lithuania,Europe
+503,3.0,2007,47,Uruguay,South America
+1152,2.0,2007,106,Kuwait,Asia
+1174,2.0,2007,108,Oman,Asia
+349,2.0,2007,32,Jamaica,North America
+778,2.0,2007,72,Macedonia,Europe
+547,2.0,2007,51,Albania,Europe
+1636,2.0,2007,150,Namibia,Africa
+1592,2.0,2007,146,Mauritania,Africa
+932,2.0,2007,86,Armenia,Asia
+866,2.0,2007,80,Slovenia,Europe
+1009,2.0,2007,93,Latvia,Europe
+2131,2.0,2007,195,Mongolia,Asia
+1603,1.0,2007,147,Mauritius,Africa
+1526,1.0,2007,140,Lesotho,Africa
+613,1.0,2007,57,Cyprus,Asia
+1284,1.0,2007,118,Botswana,Africa
+1460,1.0,2007,134,Gabon,Africa
+965,1.0,2007,89,Estonia,Europe
+2296,1.0,2007,210,Timor-Leste (East Timor),Asia
+481,1.0,2007,45,Trinidad and Tobago,North America
+1779,1.0,2007,163,Swaziland,Africa
+1504,1.0,2007,138,Guinea-Bissau,Africa
+1471,1.0,2007,135,"Gambia, The",Africa
+1097,0.0,2007,101,Bahrain,Asia
+1911,0.0,2007,175,Bhutan,Asia
+1724,0.0,2007,158,Seychelles,Africa
+1328,0.0,2007,122,Cape Verde,Africa
+1405,0.0,2007,129,Djibouti,Africa
+1427,0.0,2007,131,Equatorial Guinea,Africa
+1361,0.0,2007,125,Comoros,Africa
+1702,0.0,2007,156,Sao Tome and Principe,Africa
+1691,0.0,2007,155,Saint Helena,Africa
+1669,0.0,2007,153,Reunion,Africa
+2098,0.0,2007,192,Macau,Asia
+1834,0.0,2007,168,Western Sahara,Africa
+1922,0.0,2007,176,Brunei,Asia
+96,0.0,2007,9,Aruba,North America
+701,0.0,2007,65,Gibraltar,Europe
+734,0.0,2007,68,Iceland,Europe
+789,0.0,2007,73,Malta,Europe
+2120,0.0,2007,194,Maldives,Asia
+1196,0.0,2007,110,Qatar,Asia
+74,0.0,2007,7,Antigua and Barbuda,North America
+767,0.0,2007,71,Luxembourg,Europe
+646,0.0,2007,60,Faroe Islands,Europe
+283,0.0,2007,26,Grenada,North America
+294,0.0,2007,27,Guadeloupe,North America
+217,0.0,2007,20,Dominica,North America
+107,0.0,2007,10,"Bahamas, The",North America
+525,0.0,2007,49,"Virgin Islands,  U.S.",North America
+492,0.0,2007,46,Turks and Caicos Islands,North America
+52,0.0,2007,5,Saint Pierre and Miquelon,North America
+459,0.0,2007,43,Saint Vincent/Grenadines,North America
+448,0.0,2007,42,Saint Lucia,North America
+437,0.0,2007,41,Saint Kitts and Nevis,North America
+360,0.0,2007,33,Martinique,North America
+371,0.0,2007,34,Montserrat,North America
+162,0.0,2007,15,Cayman Islands,North America
+118,0.0,2007,11,Barbados,North America
+129,0.0,2007,12,Belize,North America
+8,0.0,2007,1,Bermuda,North America
+30,0.0,2007,3,Greenland,North America
+1988,0.0,2007,182,French Polynesia,Oceania
+1977,0.0,2007,181,Fiji,Oceania
+536,0.0,2007,50,"Virgin Islands, British",North America
+2307,0.0,2007,211,Tonga,Oceania
+2252,0.0,2007,206,Solomon Islands,Oceania
+2230,0.0,2007,204,Samoa,Oceania
+2186,0.0,2007,200,Niue,Oceania
+2142,0.0,2007,196,Nauru,Oceania
+2164,0.0,2007,198,New Caledonia,Oceania
+1999,0.0,2007,183,Guam,Oceania
+2054,0.0,2007,188,Kiribati,Oceania
+1966,0.0,2007,180,Cook Islands,Oceania
+1878,0.0,2007,172,American Samoa,Oceania
+2329,0.0,2007,213,Vanuatu,Oceania
+2318,0.0,2007,212,U.S. Pacific Islands,Oceania
+316,0.0,2007,29,Guyana,South America
+272,0.0,2007,25,French Guiana,South America
+261,0.0,2007,24,Falkland Islands (Islas Malvinas),South America
+470,0.0,2007,44,Suriname,South America
+668,,2007,62,Former Serbia and Montenegro,Europe
