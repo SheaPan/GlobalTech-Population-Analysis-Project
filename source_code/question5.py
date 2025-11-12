@@ -75,6 +75,7 @@ plt.text(2008,49,'Spain grew fastest',color='red',fontsize=11)
 plt.show()
 
 # Insight: total population growth in Europe is small (2 million) and concentrated in Spain, France, UK, Ireland, Italy.
-# This suggests that most European countries face stagnation or decline, which can impact labor market and migration policies.
+# This suggests that most European countries face stagnation or decline, 
+# which can impact labor market and migration policies.
 # Goverments should focus on encouraging population growth and planning for aging populations.
 # Detailed demographic data (age, birth/death rate, migration) can guide long-term strategic planning.
