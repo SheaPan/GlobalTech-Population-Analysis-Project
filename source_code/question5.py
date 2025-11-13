@@ -10,12 +10,12 @@ df_pop=prepare_data()
 # c. And create a line plot showing the population changes of these countries from 2000 to 2010.
 
 ## a
-# Step 1: prepare europe growth data in 2000 and 2010
+# Step 1: Prepare European growth data in 2000 and 2010
 pop_europe=df_pop.loc[df_pop['continent']=='Europe']
 europe_2000=pop_europe[pop_europe['year']==2000]
 europe_2010=pop_europe[pop_europe['year']==2010]
 
-# Step 2: merge the two years on country name, so each row has two population in different years
+# Step 2: merge the two years on the country name, so each row has two populations in different years
 europe_growth=pd.merge(
     left=europe_2000,
     right=europe_2010,
@@ -24,7 +24,7 @@ europe_growth=pd.merge(
     suffixes=('_2000','_2010')
 )
 
-# Step 3: add a new column with value of population growth between 2000 and 2010
+# Step 3: add a new column with the value of population growth between 2000 and 2010
 europe_growth['growth_pop']=europe_growth['population_2010']-europe_growth['population_2000']
 
 # Step 4: calculate the total population growth and display the result
@@ -45,12 +45,12 @@ for i in top5_growth['country name']:
 # Step 1: get full 2000-2010 data for the top 5 countries
 top5_data=pop_europe[pop_europe['country name'].isin(top5_growth['country name'])]
 
-# Step 2: create a line chart
+# Step 2: Create a line chart
 plt.figure(figsize=(10,6))
 
 top1=top5_growth['country name'].iloc[0]
 colors=['skyblue','lightgreen','orange','plum']
-i=0  # give color a index to display
+i=0  # give colour an index to display
 
 # Create multiple lines in one line chart
 for country in top5_growth['country name']:
@@ -58,10 +58,10 @@ for country in top5_growth['country name']:
     if country == top1:   # highlighted line (red and thicker)
         plt.plot(country_data['year'],country_data['population'],
                  marker='o',color='red',linewidth=2,label=country)
-    else:                 # other lines (different colors)
+    else:                 # other lines (different colours)
         plt.plot(country_data['year'],country_data['population'],
                  marker='o',color=colors[i],linewidth=1,label=country)
-        i += 1            # automatically run in 'colors' list
+        i += 1            # automatically run in 'colours' list
 
 # Add labels and title
 plt.xlabel('Year')
