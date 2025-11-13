@@ -24,7 +24,7 @@ below_avg_countries=below_avg['country name'].tolist()
 # Step 3: Show the result
 print(f'\nAverage population of South America in 2000: {avg_south_america_pop_2000} million')
 
-print(f'\nCountries above or equle to average:')
+print(f'\nCountries above or equal to average:')
 for a in above_avg_countries:
     print(a)
 

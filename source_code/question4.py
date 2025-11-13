@@ -18,7 +18,7 @@ for l in large_pop_2007['country name']:
 print(f'Total: {len(large_pop_2007)} countries')
 
 # Step 2: since plotting all countries is hard to read,
-# select top 20 countries for the chart demonstration, but save the full 2007 dataset for reference
+# select the top 20 countries for the chart demonstration, but save the full 2007 dataset for reference
 n=20
 top_n=pop_2007.head(n)
 pop_2007.to_csv('source_code/data/pop_2007_full.csv', index=False)
