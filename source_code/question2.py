@@ -9,13 +9,13 @@ df_pop=prepare_data()
 # b.Create a bar chart showing the population distribution across African countries in 2010.
 
 ## a
-# Filter dataset for African countries in 2010 and calculate the total population
+# Filter the dataset for African countries in 2010 and calculate the total population
 africa_2010=df_pop.loc[(df_pop['continent']=='Africa')&(df_pop['year']==2010)]
 total_africa_pop_2010=africa_2010['population'].sum()
 print(f'\nTotal population for African countries in 2010: {total_africa_pop_2010} million')
 
 ## b
-# Step 1: Sort data by population descending for better readability in chart
+# Step 1: Sort data by population descending for better readability in the chart
 africa_2010_sorted=africa_2010.sort_values(by='population',ascending=False)
 
 # Extract x-axis and y-axis for plotting
@@ -26,7 +26,7 @@ countries=africa_2010_sorted.loc[:,'country name']
 plt.figure(figsize=(10,12))
 plt.barh(countries,population,color='skyblue')
 
-# Customize and tidy up the bar chart
+# Customise and tidy up the bar chart
 plt.gca().invert_yaxis()
 plt.xlabel('Population in 2010 (millions)')
 plt.ylabel('Country in Africa')
@@ -34,7 +34,7 @@ plt.title('Population Distribution across African Countries in 2010')
 plt.tight_layout()
 plt.margins(y=0.01)
 
-# Identify top 3 largest population countries for adding special annotations on the chart
+# Identify the top 3 largest population countries for adding special annotations on the chart
 top3_countries=africa_2010_sorted['country name'].head(3).tolist()
 top3_population=africa_2010_sorted['population'].head(3).tolist()
 print('\nTop 3 African countries by population in 2010:')
