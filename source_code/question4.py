@@ -33,7 +33,7 @@ plt.scatter(top_n['population'],top_n['country name'],
 plt.scatter(large_pop_2007['population'],large_pop_2007['country name'],
             color='red',label='>1000M')
 
-# Customize and tidy up the chart
+# Customise and tidy up the chart
 plt.gca().invert_yaxis()
 plt.xscale('log')
 plt.xlabel('Population in 2007 (millions)')
@@ -56,7 +56,7 @@ plt.show()
 
 # Insight: Only China and India exceeded 1 billion people in 2007, showing extreme population concentration. 
 # This has major implications for global economic planning and resource management.
-# Since it is difficult to display all countries in a single chart, the visualization focuses on the top 20 countries,
+# Since it is difficult to display all countries in a single chart, the visualisation focuses on the top 20 countries,
 # which means smaller countries are not clearly represented.
 # Using log-scaled visualisations allows policymakers to compare population trends across all countries without being dominated by the largest populations. 
 # For smaller countries, grouping by region can reveal growth patterns and inform regional development strategies.
