@@ -37,7 +37,7 @@ This project highlights my ability to **transform raw data into meaningful insig
 
 ## 📁 Folder Structure
 
-- [PROJECT-PYTHON/](./)
+- [GLOBALTECH-PROJECT/](./)
   - [image/](./image)                                      <!-- Folder containing generated plots -->
     - [africa_2010_bar.png](./image/africa_2010_bar.png)
     - [europe_top5_growth.png](./image/europe_top5_growth.png)
@@ -231,9 +231,9 @@ Decision-making should focus on encouraging population growth and planning for a
 pip install pandas matplolib
 ```
 
-3. Navigate to the GlobalTech-Data-Analysis-Project folder:
+3. Navigate to the GlobalTech-Project folder:
 ```python
-cd GlobalTech-Data-Analysis-Project
+cd GlobalTech-Project
 ```
 
 4. Run the scripts for each question individually:
