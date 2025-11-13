@@ -1,4 +1,4 @@
-# GlobalTech Population Analysis Project
+# 🌍 GlobalTech Population Analysis Project
 
 Name: Xue Pan
 
@@ -8,7 +8,7 @@ Date: November 2025
 
 ---
 
-## Project Overview
+## 📝 Project Overview
 This project presents a simulated scenario where I analyse a dataset of **population statistics** to generate actionable insights for a consultancy, GlobalTech, serving government departments. It requires independent problem-solving and data-driven decision-making.  
 
 This project demonstrates my ability to apply **Python programming** and **data analysis techniques** to real-world datasets in a professional context.
@@ -22,7 +22,7 @@ Using **Pandas** for data manipulation and **Matplotlib** for visualisation, the
 
 The project addresses **five analytical questions** designed to test both technical proficiency and the ability to interpret data for decision-making. Each analysis is fully reproducible in Python, highlighting best practices in coding, documentation, and visualisation.
  
-## Project Instructions
+## 🛠️ Project Instructions
 The task was completed independently, following these requirements:  
 
 1. Analyse the provided population dataset using **Python**.  
@@ -35,7 +35,7 @@ The task was completed independently, following these requirements:
 
 This project highlights my ability to **transform raw data into meaningful insights** — a core skill for any data analyst.
 
-## Folder Structure
+## 📁 Folder Structure
 
 - [PROJECT-PYTHON/](./)
   - [image/](./image)                                      <!-- Folder containing generated plots -->
@@ -55,12 +55,14 @@ This project highlights my ability to **transform raw data into meaningful insig
     - [question5.py](./source_code/question5.py)
   - [README.md](./README.md)                               <!-- Project documentation and report -->
 
-## Answers 
+## 📊 Answers 
 
-Note: The dataset contains 644 population values equal to 0 and 8 missing values (NaN).
+> **Note:** The dataset contains 644 population values equal to 0 and 8 missing values (NaN).
 Results may be affected and might not fully reflect the true population distribution. 
 
-### 1. Countries with No Population Data in 2000
+<br>
+
+### 1️⃣ Countries with No Population Data in 2000
 
 Number of countries with no recorded population in 2000: **60**
 
@@ -133,8 +135,9 @@ Number of countries with no recorded population in 2000: **60**
 The dataset shows that 60 countries had no recorded population in 2000, mainly small and geographically remote areas in Oceania and North America. This indicates that population monitoring in smaller or less developed regions may be inconsistent, which could bias regional analyses. 
 
 For decision-making, it is important to treat these missing values carefully. Possible strategies include using historical growth rates or alternative official sources to fill the missing values. Improving data coverage would help with more accurate demographic trends analysis and further decision-making, like the allocation of resources.
+<br><br>
 
-### 2. Total Population of Africa in 2010
+### 2️⃣ Total Population of Africa in 2010
 
 Total population for African countries in 2010: **991.0 million**
 
@@ -150,8 +153,9 @@ Total population for African countries in 2010: **991.0 million**
 Africa’s total population in 2010 was 991 million. The population distribution is highly skewed, with a long tail toward a few very populous countries such as Nigeria, Ethiopia, and Egypt, which have an important influence on policy and planning. For instance, healthcare, infrastructure and education resources should prioritise high-population regions, while considering strategies for smaller countries that may have less visible needs. 
 
 A decision-making approach could involve weighted allocation of resources. Additionally, countries with unreliable population data should be carefully considered to avoid misinformed decisions and unequal resource allocation.
+<br><br>
 
-### 3. Average Population in South America (2000)  
+### 3️⃣ Average Population in South America (2000)  
 
 Average population of South America in 2000: **24.5 million**
 
@@ -178,8 +182,9 @@ Average population of South America in 2000: **24.5 million**
 The population in South America is concentrated in a few countries like Brazil, Argentina, Colombia, and Peru, with most other countries below the regional average. This uneven distribution suggests that regional development, economic policies, and resource allocation need to consider population scale.
 
 Using only the average population may not be sufficient for policy-making. Measures such as the median or weighted average can provide a more accurate view, and considering the actual population distribution and density is essential for designing effective and equitable policies.
+<br><br>
 
-### 4. Countries with Population > 1000 Million (2007)
+### 4️⃣ Countries with Population > 1000 Million (2007)
 
 **Countries with population over 1000M in 2007:**
 
@@ -197,8 +202,9 @@ The full 2007 dataset is saved in "pop_2007_full.csv". The Top 20 countries' dat
 Only China and India exceeded one billion people in 2007, demonstrating an extreme concentration of the global population. This concentration has significant implications for global economic planning and resource management. Governments and international organisations may need to prioritise these countries in areas such as energy, trade, and infrastructure development.
 
 To analyse population trends effectively, log-scaled visualisations were used to compare countries without the results being dominated by the largest populations. However, because it is difficult to display all countries clearly on a single chart, the visualisation focuses on the top 20 countries, meaning smaller nations are underrepresented. For these smaller countries, grouping them by region may help provide broader growth patterns and guide regional development strategies.
+<br><br>
 
-### 5. Population Growth in Europe (2000–2010)
+### 5️⃣ Population Growth in Europe (2000–2010)
 
 Total population growth in Europe between 2000 and 2010: **2.0 million**
 
@@ -215,8 +221,9 @@ Total population growth in Europe between 2000 and 2010: **2.0 million**
 Total population growth in Europe is small (2 million) and concentrated in Spain, France, the UK, Ireland and Italy. This suggests that most European countries face stagnation or decline,  which can impact labour market and migration policies.
 
 Decision-making should focus on encouraging population growth and planning for ageing issues. Using detailed demographic data (age, birth/death rate, migration) can guide long-term strategic planning.
+<br><br>
 
-## How to Run the Script
+## 💻 How to Run the Script
 1. Ensure Python 3 is installed
 
 2. Install required libraries:
@@ -240,7 +247,7 @@ python source_code/question5.py
 - Each script will generate the corresponding outputs and save plots in ../image/
 
 
-## Key Takeaways
+## 🔑 Key Takeaways
 This project strengthened my ability to approach real-world datasets with a critical and analytical mindset. I enhanced my skills in **Python, Pandas and Matplotlib** to clean, transform and visualise data effectively. In addition, I gained deeper insight into how **data quality, missing values and unequal distributions** can influence decision-making, such as policy design and resource allocation.
 
 **Key Achievements:**
