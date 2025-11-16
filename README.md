@@ -23,15 +23,13 @@ Using **Pandas** for data manipulation and **Matplotlib** for visualisation, the
 The project addresses **five analytical questions** designed to test both technical proficiency and the ability to interpret data for decision-making. Each analysis is fully reproducible in Python, highlighting best practices in coding, documentation, and visualisation.
  
 ## 🛠️ Project Instructions
-The task was completed independently, following these requirements:  
+The task was **completed independently**, answering the following questions and providing insights:
 
-1. Analyse the provided population dataset using **Python**.  
-2. Submit two deliverables:  
-   - **Python scripts** with code for analysing (including plots) and relevant comments explaining my logic and decision 
-   - A **brief report** summarising key findings, limitations and suggestions for further exploration.  
-3. Use **Pandas** for data manipulation and **Matplotlib** for visualisations.  
-4. Ensure all code is **well-documented, readable, and reproducible**.  
-5. Present findings in a professional, clear and concise manner suitable for business or government audiences.  
+1. How many countries had no recorded population data (0) for the year 2000? List these countries along with their regions.
+2. Calculate the total population for all African countries in 2010. Create a bar chart showing the population distribution across African countries in 2010.
+3. Determine the average population of countries in South America for the year 2000. Highlight countries with populations above and below this average. Include the lists in your analysis.
+4. Identify the countries with populations exceeding 1000 million in 2007. Create a bar chart or scatter plot to display all countries' populations in 2007, marking those above 1000.
+5. Calculate the total population growth in Europe between 2000 and 2010. Identify the top 5 European countries by population growth during this period, and create a line plot showing the population changes of these countries from 2000 to 2010. 
 
 This project highlights my ability to **transform raw data into meaningful insights** — a core skill for any data analyst.
 
