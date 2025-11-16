@@ -37,7 +37,7 @@ This project highlights my ability to **transform raw data into meaningful insig
 
 ## 📁 Folder Structure
 
-- [GLOBALTECH-PROJECT/](./)
+- [GlobalTech-Project/](./)
   - [image/](./image)                                      <!-- Folder containing generated plots -->
     - [africa_2010_bar.png](./image/africa_2010_bar.png)
     - [europe_top5_growth.png](./image/europe_top5_growth.png)
